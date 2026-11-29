@@ -1,5 +1,34 @@
 {
-  "sources": [],
+  "sources": [
+    {
+      "name": "Python Insider",
+      "platform": "website",
+      "url": "https://blog.python.org/rss.xml",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "Django weblog",
+      "platform": "website",
+      "url": "https://www.djangoproject.com/rss/weblog/",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "Hacker News",
+      "platform": "website",
+      "url": "https://news.ycombinator.com/rss",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "Simon Willison",
+      "platform": "website",
+      "url": "https://simonwillison.net/atom/everything/",
+      "enabled": true,
+      "interval_minutes": 30
+    }
+  ],
   "settings": {
     "max_entries_per_feed": 500,
     "request_timeout": 20,
