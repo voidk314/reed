@@ -27,6 +27,48 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "interval_minutes": 30
+    },
+    {
+      "name": "Rust Blog",
+      "platform": "website",
+      "url": "https://blog.rust-lang.org/feed.xml",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "This Week in Rust",
+      "platform": "website",
+      "url": "https://this-week-in-rust.org/rss.xml",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "Julia Evans",
+      "platform": "website",
+      "url": "https://jvns.ca/atom.xml",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "Math with Bad Drawings",
+      "platform": "website",
+      "url": "https://mathwithbaddrawings.com/feed/",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "Quanta Magazine",
+      "platform": "website",
+      "url": "https://www.quantamagazine.org/feed/",
+      "enabled": true,
+      "interval_minutes": 30
+    },
+    {
+      "name": "Baeldung Java",
+      "platform": "website",
+      "url": "https://www.baeldung.com/feed",
+      "enabled": true,
+      "interval_minutes": 30
     }
   ],
   "settings": {
