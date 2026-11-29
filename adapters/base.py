@@ -152,7 +152,9 @@ class FeedAdapter(BaseAdapter):
         entries: list[Entry] = []
         skipped = 0
         for item in parsed.entries:
-            content: Any = item.get("content") or item.get("summary") or item.get("description") or ""
+            # Prefer the publisher's concise summary when it exists. Full-content
+            # fields are often entire articles and make reader previews unwieldy.
+            content: Any = item.get("summary") or item.get("description") or item.get("content") or ""
             author = (item.get("author_detail") or {}).get("name") or item.get("author") or ""
             media_urls: list[str] = []
             for media in item.get("media_content", []) + item.get("media_thumbnail", []):

@@ -154,7 +154,10 @@ def test_feed_generation_emits_valid_rss_with_stable_guid_and_date(tmp_path) -> 
     assert len(items) == 1
     assert items[0].findtext("guid") == "newer"
     assert items[0].findtext("title") == "Item newer"
-    assert items[0].findtext("description") == "News & updates\n\nSource: Example"
+    assert items[0].findtext("description") == (
+        '<p>News &amp; updates</p>'
+        '<p><small><a href="https://example.com/new">Read the original at Example</a></small></p>'
+    )
     assert items[0].findtext("pubDate")
     assert root.findtext("./channel/lastBuildDate")
     atom_link = root.find("./channel/{http://www.w3.org/2005/Atom}link[@rel='self']")

@@ -166,6 +166,8 @@ Generated feeds:
 - `public/feeds/websites.xml` (website, Medium, and Substack entries)
 - `public/feeds/source-<name-slug>.xml` for each enabled source
 
+Feed items use a compact preview (up to 700 characters), a link back to the original post, and source/author attribution. Preview markup is escaped for RSS/XML and rendered as simple paragraphs in compatible readers; the source article remains available from its link.
+
 ## GitHub Actions and Pages deployment
 
 The included workflow runs on pushes to `master`, at minutes 7 and 37 of each hour, and on manual execution. It runs tests, fetches due sources, commits `data/entries.json`, and publishes the `public/` directory as a Pages artifact. It uses a workflow concurrency group so two publisher runs cannot overlap. The committed JSON file is canonical history; no Actions cache is used as storage. The standard Actions runners and Pages are free for this setup when the repository is public.
