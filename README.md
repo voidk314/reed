@@ -168,7 +168,7 @@ Generated feeds:
 
 ## GitHub Actions and Pages deployment
 
-The included workflow runs at minutes 7 and 37 of each hour, supports manual execution, runs tests, fetches due sources, commits `data/entries.json`, and publishes the `public/` directory as a Pages artifact. It uses a workflow concurrency group so two publisher runs cannot overlap. The committed JSON file is canonical history; no Actions cache is used as storage. The standard Actions runners and Pages are free for this setup when the repository is public.
+The included workflow runs on pushes to `master`, at minutes 7 and 37 of each hour, and on manual execution. It runs tests, fetches due sources, commits `data/entries.json`, and publishes the `public/` directory as a Pages artifact. It uses a workflow concurrency group so two publisher runs cannot overlap. The committed JSON file is canonical history; no Actions cache is used as storage. The standard Actions runners and Pages are free for this setup when the repository is public.
 
 ### Complete deployment walkthrough
 
@@ -176,17 +176,17 @@ The included workflow runs at minutes 7 and 37 of each hour, supports manual exe
 2. From this project folder, initialize and push the default branch (replace the account and branch names):
 
    ```bash
-   git init -b main
+   git init -b master
    git add .
    git commit -m "Build personal RSS engine"
    git remote add origin https://github.com/YOUR-ACCOUNT/my-rss.git
-   git push -u origin main
+   git push -u origin master
    ```
 
 3. On GitHub, open **Settings → Pages**. Under **Build and deployment**, set **Source** to **GitHub Actions**. GitHub's [Pages Actions publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) describes this source setting.
 4. Open **Settings → Actions → General → Workflow permissions** and enable **Read and write permissions**. The workflow needs `contents: write` only to commit `data/entries.json`; its Pages publishing permissions are limited to `pages: write` and `id-token: write`.
-5. Add real public sources to `config/sources.json` and push the change to `main`. Review your source list and history first: both are visible in a public repository.
-6. In the repository, open **Actions → Fetch and publish RSS feeds → Run workflow**. Choose `main`; leave **force** enabled for the first run. The workflow validates the project, fetches sources, saves history, then deploys the site.
+5. Add real public sources to `config/sources.json` and push the change to `master`. Review your source list and history first: both are visible in a public repository.
+6. Push the source list change to `master`; that push starts the first deployment. You can also open **Actions → Fetch and publish RSS feeds → Run workflow**, choose `master`, and leave **force** enabled to fetch every source immediately. The workflow validates the project, fetches sources, saves history, then deploys the site.
 7. Wait for the job to finish. In **Settings → Pages**, click **Visit site**. The feed URLs are:
 
    ```text
