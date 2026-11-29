@@ -1,0 +1,15 @@
+{
+  "sources": [],
+  "settings": {
+    "max_entries_per_feed": 500,
+    "request_timeout": 20,
+    "user_agent": "PersonalRSS/1.0 (+self-hosted RSS reader)",
+    "deduplicate": true,
+    "max_retries": 2,
+    "retry_backoff_seconds": 0.5,
+    "min_request_interval_seconds": 1.0,
+    "max_parallel_sources": 5,
+    "respect_robots_txt": true,
+    "public_base_url": null
+  }
+}
