@@ -2452,18 +2452,72 @@
       "media_urls": [
         "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp"
       ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Week Progress",
+      "content": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "published_at": "2026-11-30T19:57:27Z",
+      "fetched_at": "2026-12-01T06:02:35.741646Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "llm-glm 0.1",
+      "content": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "published_at": "2026-11-23T20:19:15Z",
+      "fetched_at": "2026-12-01T06:02:35.741646Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.quantamagazine.org/?p=169635",
+      "source": "Quanta Magazine",
+      "platform": "website",
+      "author": "Natalie Wolchover",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "content": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "published_at": "2026-11-30T15:14:15Z",
+      "fetched_at": "2026-12-01T06:02:35.741646Z",
+      "media_urls": [
+        "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp"
+      ]
+    },
+    {
+      "id": "website:https://www.baeldung.com/?p=205492",
+      "source": "Baeldung Java",
+      "platform": "website",
+      "author": "Emmanouil Varvarigos",
+      "title": "Share Consumer Support in Spring Boot for Apache Kafka",
+      "content": "Learn how to set up Kafka share consumers in a Spring Boot application to allow multiple consumers to consume from the same topic in parallel, without splitting it into multiple partitions. The post Share Consumer Support in Spring Boot for Apache Kafka first appeared on Baeldung .",
+      "url": "https://www.baeldung.com/spring-boot-kafka-share-consumer-support",
+      "published_at": "2026-12-01T01:47:43Z",
+      "fetched_at": "2026-12-01T06:02:35.741646Z",
+      "media_urls": [
+        "https://www.baeldung.com/wp-content/uploads/2024/11/Data-Featured-Image-05-1024x536.jpg"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-11-30T15:13:18.211670+00:00",
-    "django-weblog": "2026-11-30T15:13:18.211670+00:00",
+    "baeldung-java": "2026-12-01T06:02:35.741646+00:00",
+    "django-weblog": "2026-12-01T06:02:35.741646+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-11-30T15:13:18.211670+00:00",
-    "math-with-bad-drawings": "2026-11-30T15:13:18.211670+00:00",
-    "python-insider": "2026-11-30T15:13:18.211670+00:00",
-    "quanta-magazine": "2026-11-30T15:13:18.211670+00:00",
-    "rust-blog": "2026-11-30T15:13:18.211670+00:00",
-    "simon-willison": "2026-11-30T15:13:18.211670+00:00",
-    "this-week-in-rust": "2026-11-30T15:13:18.211670+00:00"
+    "julia-evans": "2026-12-01T06:02:35.741646+00:00",
+    "math-with-bad-drawings": "2026-12-01T06:02:35.741646+00:00",
+    "python-insider": "2026-12-01T06:02:35.741646+00:00",
+    "quanta-magazine": "2026-12-01T06:02:35.741646+00:00",
+    "rust-blog": "2026-12-01T06:02:35.741646+00:00",
+    "simon-willison": "2026-12-01T06:02:35.741646+00:00",
+    "this-week-in-rust": "2026-12-01T06:02:35.741646+00:00"
   }
 }
