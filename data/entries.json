@@ -2506,18 +2506,118 @@
       "media_urls": [
         "https://www.baeldung.com/wp-content/uploads/2024/11/Data-Featured-Image-05-1024x536.jpg"
       ]
+    },
+    {
+      "id": "website:https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/",
+      "source": "Django weblog",
+      "platform": "website",
+      "author": "Jeff Triplett and the DSF Board",
+      "title": "Welcome Our Executive Director",
+      "content": "We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director. Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the DSF, she will focus on growing the resources that keep Django sustainable and on supporting the Fellows, volunteers, and contributors who make the project what it is. Most recently, Paola was Director of Development at Floating Museum, a Chicago arts nonprofit, where she led foundation, government, corporate, and individual giving. Earlier in her career, she founded Paraguay's first AgTech accelerator with Global Entrepreneurship Network Paraguay, worked at the U.S. Embassy in Asunción, and received NADO's Aliceann Wohlbruck Impact Award for her economic development work. She holds an MBA from Universidad Europea de Madrid and a BA in Communications from Universidad Nacional de Asunción. Paola speaks six languages: English, Spanish, Portuguese, Italian, German, and Guaraní. She has worked as an interpreter for organizations including the United Nations and the European Union, and she sees working across languages and cultures as a real asset for a community as global as Django's. She lives in Chicago, where she volunteers with No Salt Sailing, a nonprofit offering therapeutic sailing for military veterans, and leads the local LPGA Amateurs chapter. Say hello Paola would love to hear from you. If you work at a company that depends on Django, run a Django event or community group, or have ideas about how the DSF can better support the project, please reach out to her at paola@djangoproject.com . Please join us in welcoming Paola to the Django community! Thank you Hiring an Executive Director has been one of the board's biggest goals for the past two years, and we announced the search back in June. Thank you to everyone who applied or shared the posting. Thank you to the six Django agencies that jointly pledged funding toward the Executive Director's first year: Caktus Group , Lincoln Loop , Six Feet Up , Cuttlesoft , OddBird , and Two Rock Software . Read the Docs also chipped in after we announced the search. Thank you as well to all of our donors who chipped in to help us fundraise. Thank you to the Board of Directors, who were all involved from start to finish through several rounds and dozens of interviews, and to our Board Assistant and our Fellows, who helped throughout the last three months. Together, the group put hundreds of hours into this search.",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/",
+      "published_at": "2026-12-01T14:00:00Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "content": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "published_at": "2026-12-01T23:59:01Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette 1.0a46",
+      "content": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "published_at": "2026-12-01T23:08:10Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/2026-12-01/CleanShot%202026-12-01%20at%204.48.18%20PM.png"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "ty 1.0",
+      "content": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "published_at": "2026-12-01T21:53:09Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "content": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "published_at": "2026-12-01T20:48:54Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Quoting Josh Dunsterville",
+      "content": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "published_at": "2026-12-01T16:10:18Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/1/datasette/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette 1.0a45",
+      "content": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "published_at": "2026-12-01T00:04:32Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": [
+        "https://docs.datasette.io/en/latest/_images/many-to-many-table.webp"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Nov/23/datasette/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette 1.0a44",
+      "content": "Release: datasette 1.0a44 Alpha release that settles a great deal of the outstanding JSON and internal APIs needed prior to the stable 1.0 release. Tags: datasette",
+      "url": "https://simonwillison.net/2026/Nov/23/datasette/",
+      "published_at": "2026-11-23T00:00:40Z",
+      "fetched_at": "2026-12-02T02:01:16.536733Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-01T06:02:35.741646+00:00",
-    "django-weblog": "2026-12-01T06:02:35.741646+00:00",
+    "baeldung-java": "2026-12-02T02:01:16.536733+00:00",
+    "django-weblog": "2026-12-02T02:01:16.536733+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-01T06:02:35.741646+00:00",
-    "math-with-bad-drawings": "2026-12-01T06:02:35.741646+00:00",
-    "python-insider": "2026-12-01T06:02:35.741646+00:00",
-    "quanta-magazine": "2026-12-01T06:02:35.741646+00:00",
-    "rust-blog": "2026-12-01T06:02:35.741646+00:00",
-    "simon-willison": "2026-12-01T06:02:35.741646+00:00",
-    "this-week-in-rust": "2026-12-01T06:02:35.741646+00:00"
+    "julia-evans": "2026-12-02T02:01:16.536733+00:00",
+    "math-with-bad-drawings": "2026-12-02T02:01:16.536733+00:00",
+    "python-insider": "2026-12-02T02:01:16.536733+00:00",
+    "quanta-magazine": "2026-12-02T02:01:16.536733+00:00",
+    "rust-blog": "2026-12-02T02:01:16.536733+00:00",
+    "simon-willison": "2026-12-02T02:01:16.536733+00:00",
+    "this-week-in-rust": "2026-12-02T02:01:16.536733+00:00"
   }
 }
