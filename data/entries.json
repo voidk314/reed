@@ -2718,18 +2718,44 @@
       "published_at": "2026-12-02T05:00:00Z",
       "fetched_at": "2026-12-04T01:24:09.063650Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "November sponsors-only newsletter",
+      "content": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "published_at": "2026-12-04T18:48:52Z",
+      "fetched_at": "2026-12-04T21:37:10.539139Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.quantamagazine.org/?p=169775",
+      "source": "Quanta Magazine",
+      "platform": "website",
+      "author": "Rohini Subrahmanyam",
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "content": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "published_at": "2026-12-04T15:16:26Z",
+      "fetched_at": "2026-12-04T21:37:10.539139Z",
+      "media_urls": [
+        "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-04T13:36:05.223933+00:00",
-    "django-weblog": "2026-12-04T13:36:05.223933+00:00",
+    "baeldung-java": "2026-12-04T21:37:10.539139+00:00",
+    "django-weblog": "2026-12-04T21:37:10.539139+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-04T13:36:05.223933+00:00",
-    "math-with-bad-drawings": "2026-12-04T13:36:05.223933+00:00",
-    "python-insider": "2026-12-04T13:36:05.223933+00:00",
-    "quanta-magazine": "2026-12-04T13:36:05.223933+00:00",
-    "rust-blog": "2026-12-04T13:36:05.223933+00:00",
-    "simon-willison": "2026-12-04T13:36:05.223933+00:00",
-    "this-week-in-rust": "2026-12-04T13:36:05.223933+00:00"
+    "julia-evans": "2026-12-04T21:37:10.539139+00:00",
+    "math-with-bad-drawings": "2026-12-04T21:37:10.539139+00:00",
+    "python-insider": "2026-12-04T21:37:10.539139+00:00",
+    "quanta-magazine": "2026-12-04T21:37:10.539139+00:00",
+    "rust-blog": "2026-12-04T21:37:10.539139+00:00",
+    "simon-willison": "2026-12-04T21:37:10.539139+00:00",
+    "this-week-in-rust": "2026-12-04T21:37:10.539139+00:00"
   }
 }
