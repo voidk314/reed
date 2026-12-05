@@ -2780,18 +2780,30 @@
       "published_at": "2026-12-05T06:14:18Z",
       "fetched_at": "2026-12-05T11:43:22.718569Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "content": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . — Joint statement from OpenAI and Anthropic , on recent advances in cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "published_at": "2026-12-05T18:13:53Z",
+      "fetched_at": "2026-12-05T20:16:33.697549Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-05T11:43:22.718569+00:00",
-    "django-weblog": "2026-12-05T11:43:22.718569+00:00",
+    "baeldung-java": "2026-12-05T20:16:33.697549+00:00",
+    "django-weblog": "2026-12-05T20:16:33.697549+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-05T11:43:22.718569+00:00",
-    "math-with-bad-drawings": "2026-12-05T11:43:22.718569+00:00",
-    "python-insider": "2026-12-05T11:43:22.718569+00:00",
-    "quanta-magazine": "2026-12-05T11:43:22.718569+00:00",
-    "rust-blog": "2026-12-05T11:43:22.718569+00:00",
-    "simon-willison": "2026-12-05T11:43:22.718569+00:00",
-    "this-week-in-rust": "2026-12-05T11:43:22.718569+00:00"
+    "julia-evans": "2026-12-05T20:16:33.697549+00:00",
+    "math-with-bad-drawings": "2026-12-05T20:16:33.697549+00:00",
+    "python-insider": "2026-12-05T20:16:33.697549+00:00",
+    "quanta-magazine": "2026-12-05T20:16:33.697549+00:00",
+    "rust-blog": "2026-12-05T20:16:33.697549+00:00",
+    "simon-willison": "2026-12-05T20:16:33.697549+00:00",
+    "this-week-in-rust": "2026-12-05T20:16:33.697549+00:00"
   }
 }
