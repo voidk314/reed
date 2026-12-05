@@ -2768,18 +2768,30 @@
       "published_at": "2026-12-04T23:34:10Z",
       "fetched_at": "2026-12-05T03:02:11.781371Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Quoting Lawrence Lessig",
+      "content": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "published_at": "2026-12-05T06:14:18Z",
+      "fetched_at": "2026-12-05T11:43:22.718569Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-05T03:02:11.781371+00:00",
-    "django-weblog": "2026-12-05T03:02:11.781371+00:00",
+    "baeldung-java": "2026-12-05T11:43:22.718569+00:00",
+    "django-weblog": "2026-12-05T11:43:22.718569+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-05T03:02:11.781371+00:00",
-    "math-with-bad-drawings": "2026-12-05T03:02:11.781371+00:00",
-    "python-insider": "2026-12-05T03:02:11.781371+00:00",
-    "quanta-magazine": "2026-12-05T03:02:11.781371+00:00",
-    "rust-blog": "2026-12-05T03:02:11.781371+00:00",
-    "simon-willison": "2026-12-05T03:02:11.781371+00:00",
-    "this-week-in-rust": "2026-12-05T03:02:11.781371+00:00"
+    "julia-evans": "2026-12-05T11:43:22.718569+00:00",
+    "math-with-bad-drawings": "2026-12-05T11:43:22.718569+00:00",
+    "python-insider": "2026-12-05T11:43:22.718569+00:00",
+    "quanta-magazine": "2026-12-05T11:43:22.718569+00:00",
+    "rust-blog": "2026-12-05T11:43:22.718569+00:00",
+    "simon-willison": "2026-12-05T11:43:22.718569+00:00",
+    "this-week-in-rust": "2026-12-05T11:43:22.718569+00:00"
   }
 }
