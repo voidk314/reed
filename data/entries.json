@@ -2744,18 +2744,42 @@
       "media_urls": [
         "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp"
       ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "content": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "published_at": "2026-12-04T23:54:46Z",
+      "fetched_at": "2026-12-05T03:02:11.781371Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "content": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "published_at": "2026-12-04T23:34:10Z",
+      "fetched_at": "2026-12-05T03:02:11.781371Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-04T21:37:10.539139+00:00",
-    "django-weblog": "2026-12-04T21:37:10.539139+00:00",
+    "baeldung-java": "2026-12-05T03:02:11.781371+00:00",
+    "django-weblog": "2026-12-05T03:02:11.781371+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-04T21:37:10.539139+00:00",
-    "math-with-bad-drawings": "2026-12-04T21:37:10.539139+00:00",
-    "python-insider": "2026-12-04T21:37:10.539139+00:00",
-    "quanta-magazine": "2026-12-04T21:37:10.539139+00:00",
-    "rust-blog": "2026-12-04T21:37:10.539139+00:00",
-    "simon-willison": "2026-12-04T21:37:10.539139+00:00",
-    "this-week-in-rust": "2026-12-04T21:37:10.539139+00:00"
+    "julia-evans": "2026-12-05T03:02:11.781371+00:00",
+    "math-with-bad-drawings": "2026-12-05T03:02:11.781371+00:00",
+    "python-insider": "2026-12-05T03:02:11.781371+00:00",
+    "quanta-magazine": "2026-12-05T03:02:11.781371+00:00",
+    "rust-blog": "2026-12-05T03:02:11.781371+00:00",
+    "simon-willison": "2026-12-05T03:02:11.781371+00:00",
+    "this-week-in-rust": "2026-12-05T03:02:11.781371+00:00"
   }
 }
