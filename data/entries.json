@@ -2792,18 +2792,44 @@
       "published_at": "2026-12-05T18:13:53Z",
       "fetched_at": "2026-12-05T20:16:33.697549Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "content": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "published_at": "2026-12-05T23:57:34Z",
+      "fetched_at": "2026-12-06T01:51:49.004405Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/2026/datasette-advent.webp"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette-llm 0.2a0",
+      "content": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai\n# Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "published_at": "2026-12-05T23:12:52Z",
+      "fetched_at": "2026-12-06T01:51:49.004405Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-05T20:16:33.697549+00:00",
-    "django-weblog": "2026-12-05T20:16:33.697549+00:00",
+    "baeldung-java": "2026-12-06T01:51:49.004405+00:00",
+    "django-weblog": "2026-12-06T01:51:49.004405+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-05T20:16:33.697549+00:00",
-    "math-with-bad-drawings": "2026-12-05T20:16:33.697549+00:00",
-    "python-insider": "2026-12-05T20:16:33.697549+00:00",
-    "quanta-magazine": "2026-12-05T20:16:33.697549+00:00",
-    "rust-blog": "2026-12-05T20:16:33.697549+00:00",
-    "simon-willison": "2026-12-05T20:16:33.697549+00:00",
-    "this-week-in-rust": "2026-12-05T20:16:33.697549+00:00"
+    "julia-evans": "2026-12-06T01:51:49.004405+00:00",
+    "math-with-bad-drawings": "2026-12-06T01:51:49.004405+00:00",
+    "python-insider": "2026-12-06T01:51:49.004405+00:00",
+    "quanta-magazine": "2026-12-06T01:51:49.004405+00:00",
+    "rust-blog": "2026-12-06T01:51:49.004405+00:00",
+    "simon-willison": "2026-12-06T01:51:49.004405+00:00",
+    "this-week-in-rust": "2026-12-06T01:51:49.004405+00:00"
   }
 }
