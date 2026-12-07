@@ -2856,18 +2856,30 @@
       "media_urls": [
         "https://www.baeldung.com/wp-content/uploads/2024/07/Java-Featured-12-1024x536.jpg"
       ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "content": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "published_at": "2026-12-07T05:33:18Z",
+      "fetched_at": "2026-12-07T09:44:29.767911Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-07T01:06:10.345073+00:00",
-    "django-weblog": "2026-12-07T01:06:10.345073+00:00",
+    "baeldung-java": "2026-12-07T09:44:29.767911+00:00",
+    "django-weblog": "2026-12-07T09:44:29.767911+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-07T01:06:10.345073+00:00",
-    "math-with-bad-drawings": "2026-12-07T01:06:10.345073+00:00",
-    "python-insider": "2026-12-07T01:06:10.345073+00:00",
-    "quanta-magazine": "2026-12-07T01:06:10.345073+00:00",
-    "rust-blog": "2026-12-07T01:06:10.345073+00:00",
-    "simon-willison": "2026-12-07T01:06:10.345073+00:00",
-    "this-week-in-rust": "2026-12-07T01:06:10.345073+00:00"
+    "julia-evans": "2026-12-07T09:44:29.767911+00:00",
+    "math-with-bad-drawings": "2026-12-07T09:44:29.767911+00:00",
+    "python-insider": "2026-12-07T09:44:29.767911+00:00",
+    "quanta-magazine": "2026-12-07T09:44:29.767911+00:00",
+    "rust-blog": "2026-12-07T09:44:29.767911+00:00",
+    "simon-willison": "2026-12-07T09:44:29.767911+00:00",
+    "this-week-in-rust": "2026-12-07T09:44:29.767911+00:00"
   }
 }
