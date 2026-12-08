@@ -2922,18 +2922,42 @@
       "media_urls": [
         "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp"
       ]
+    },
+    {
+      "id": "website:https://blog.python.org/2026/12/python-3153-31411/",
+      "source": "Python Insider",
+      "platform": "website",
+      "author": "Hugo van Kemenade",
+      "title": "Python 3.15.3 and 3.14.11 are out",
+      "content": "Get yer bug fixes",
+      "url": "https://blog.python.org/2026/12/python-3153-31411/",
+      "published_at": "2026-12-08T00:00:00Z",
+      "fetched_at": "2026-12-08T22:17:30.421275Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Quoting Anthropic",
+      "content": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "published_at": "2026-12-08T19:17:25Z",
+      "fetched_at": "2026-12-08T22:17:30.421275Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-08T10:43:01.492297+00:00",
-    "django-weblog": "2026-12-08T10:43:01.492297+00:00",
+    "baeldung-java": "2026-12-08T22:17:30.421275+00:00",
+    "django-weblog": "2026-12-08T22:17:30.421275+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-08T10:43:01.492297+00:00",
-    "math-with-bad-drawings": "2026-12-08T10:43:01.492297+00:00",
-    "python-insider": "2026-12-08T10:43:01.492297+00:00",
-    "quanta-magazine": "2026-12-08T10:43:01.492297+00:00",
-    "rust-blog": "2026-12-08T10:43:01.492297+00:00",
-    "simon-willison": "2026-12-08T10:43:01.492297+00:00",
-    "this-week-in-rust": "2026-12-08T10:43:01.492297+00:00"
+    "julia-evans": "2026-12-08T22:17:30.421275+00:00",
+    "math-with-bad-drawings": "2026-12-08T22:17:30.421275+00:00",
+    "python-insider": "2026-12-08T22:17:30.421275+00:00",
+    "quanta-magazine": "2026-12-08T22:17:30.421275+00:00",
+    "rust-blog": "2026-12-08T22:17:30.421275+00:00",
+    "simon-willison": "2026-12-08T22:17:30.421275+00:00",
+    "this-week-in-rust": "2026-12-08T22:17:30.421275+00:00"
   }
 }
