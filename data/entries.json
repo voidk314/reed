@@ -3009,18 +3009,46 @@
       "published_at": "2026-12-08T03:34:43Z",
       "fetched_at": "2026-12-09T07:02:37.083718Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Datasette release notes to Markdown",
+      "content": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it. I now have a page I can visit which uses Pyodide to run Sphinx against the latest copy of the rST release notes, fetched directly from GitHub. Tags: markdown , pyodide , datasette , sphinx-docs , python , restructuredtext",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "published_at": "2026-12-07T02:22:36Z",
+      "fetched_at": "2026-12-09T22:16:46.563744Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/2026/release-notes-to-markdown.webp"
+      ]
+    },
+    {
+      "id": "website:https://www.quantamagazine.org/?p=169884",
+      "source": "Quanta Magazine",
+      "platform": "website",
+      "author": "Charlie Wood",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "content": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "published_at": "2026-12-09T17:05:25Z",
+      "fetched_at": "2026-12-09T22:16:46.563744Z",
+      "media_urls": [
+        "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-09T07:02:37.083718+00:00",
-    "django-weblog": "2026-12-09T07:02:37.083718+00:00",
+    "baeldung-java": "2026-12-09T22:16:46.563744+00:00",
+    "django-weblog": "2026-12-09T22:16:46.563744+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-09T07:02:37.083718+00:00",
-    "math-with-bad-drawings": "2026-12-09T07:02:37.083718+00:00",
-    "python-insider": "2026-12-09T07:02:37.083718+00:00",
-    "quanta-magazine": "2026-12-09T07:02:37.083718+00:00",
-    "rust-blog": "2026-12-09T07:02:37.083718+00:00",
-    "simon-willison": "2026-12-09T07:02:37.083718+00:00",
-    "this-week-in-rust": "2026-12-09T07:02:37.083718+00:00"
+    "julia-evans": "2026-12-09T22:16:46.563744+00:00",
+    "math-with-bad-drawings": "2026-12-09T22:16:46.563744+00:00",
+    "python-insider": "2026-12-09T22:16:46.563744+00:00",
+    "quanta-magazine": "2026-12-09T22:16:46.563744+00:00",
+    "rust-blog": "2026-12-09T22:16:46.563744+00:00",
+    "simon-willison": "2026-12-09T22:16:46.563744+00:00",
+    "this-week-in-rust": "2026-12-09T22:16:46.563744+00:00"
   }
 }
