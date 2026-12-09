@@ -2946,18 +2946,81 @@
       "published_at": "2026-12-08T19:17:25Z",
       "fetched_at": "2026-12-08T22:17:30.421275Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/9/datasette/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette 1.0a48",
+      "content": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables. Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR . You can now configure Datasette to allow CORS requests from a specific list of domains. Tags: cors , datasette , annotated-release-notes",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "published_at": "2026-12-09T05:52:48Z",
+      "fetched_at": "2026-12-09T07:02:37.083718Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "content": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism , which entered public beta on December 1st . Here's what I see when I'm signed in: I've shared a copy of the NYC squirrel census , compiled into a SQLite database. You can see the dbshare.town page for that here , but note that the actual data is stored in my PDS. If you click the \"Open in Datasette Lite\" link you'll get a URL like this one: https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db Which decodes to: ...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&name=/3n46v7zz7ud2d.db That URL for retrieving the SQLite database file from my PDS is stable - the ?did= is my identity, the &cid= is a content hash. I'm not sure what &name= is for, it's not listed in the getBlob documentation - maybe it's there just to ensure the URL ends in .db ? Bluesky's PDS serves open CORS headers (confirmed by my CORS fetch tester tool ), which means client-side web apps like Datasette Lite can directly access files that are hosted there. Outsourcing file hosting to someone else Hosting files for other people is a risky business, especially as a free, volunteer-run service. A guide to potential liability pitfalls for people running a Mastodon instance is a handy description of some of the challenges involved. A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice. Apps like dbshare.town work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service! A bit more on how it works You sign into dbshare.town using your AT Protocol handle (mine is simonwillison.net ) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog: Note that it's requesting Spaces access to town.dbshare.vault . If you view that dbshare.town/client-metadata.json file you can see the encoded scopes it's requesting, pretty-printed here: atproto\nrepo:town.dbshare.database\nrepo:town.dbshare.like\nrepo:town.dbshare.profile\nblob:application/x-sqlite3\nblob:image/*\nspace:town.dbshare.vault\n  ?collection=town.dbshare.database\n  &action=read_self\n  &action=create\n  &action=update\n  &action=delete\n  &manage=create Those repo:town.dbshare. scopes define collections in the user's repository (a \"content-addressed Merkle-tree\", for what it's worth ) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the dbshare.town service. The blob: scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image. The space:town.dbshare.vault bit is documented here . A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it. CORS-enabled file uploads I uploaded a new file through the dbshare.town UI and used \"copy as curl\" to grab the request made by my browser. The uploaded data went directly to my PDS via the com.atproto.repo.uploadBlob method: curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \\\n  -X 'POST' \\\n  -H 'Content-Type: application/x-sqlite3' \\\n  -H 'Accept: */*' \\\n  -H 'Authorization: DPoP eyJ0e...' \\\n  -H 'Sec-Fetch-Site: cross-site' \\\n  -H 'Sec-Fetch-Mode: cors' \\\n  -H 'Origin: https://dbshare.town' \\\n  -H 'Content-Length: 835584' \\\n  -H 'DPoP: eyJhb...' \\\n  -H 'Priority: u=3, i' \\\n  -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \\\n  --data-raw $'SQLite format 3\\x00\\x10\\x00...' Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability. Tags: sqlite , datasette-lite , alex-garcia , cors , bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "published_at": "2026-12-09T04:01:29Z",
+      "fetched_at": "2026-12-09T07:02:37.083718Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp",
+        "https://static.simonwillison.net/static/2026/atproto-dbshare.webp"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "content": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "published_at": "2026-12-08T23:58:28Z",
+      "fetched_at": "2026-12-09T07:02:37.083718Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Earshot: speech to text that stays on your device",
+      "content": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "published_at": "2026-12-08T22:38:00Z",
+      "fetched_at": "2026-12-09T07:02:37.083718Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/8/datasette/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette 0.65.7",
+      "content": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "published_at": "2026-12-08T03:34:43Z",
+      "fetched_at": "2026-12-09T07:02:37.083718Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-08T22:17:30.421275+00:00",
-    "django-weblog": "2026-12-08T22:17:30.421275+00:00",
+    "baeldung-java": "2026-12-09T07:02:37.083718+00:00",
+    "django-weblog": "2026-12-09T07:02:37.083718+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-08T22:17:30.421275+00:00",
-    "math-with-bad-drawings": "2026-12-08T22:17:30.421275+00:00",
-    "python-insider": "2026-12-08T22:17:30.421275+00:00",
-    "quanta-magazine": "2026-12-08T22:17:30.421275+00:00",
-    "rust-blog": "2026-12-08T22:17:30.421275+00:00",
-    "simon-willison": "2026-12-08T22:17:30.421275+00:00",
-    "this-week-in-rust": "2026-12-08T22:17:30.421275+00:00"
+    "julia-evans": "2026-12-09T07:02:37.083718+00:00",
+    "math-with-bad-drawings": "2026-12-09T07:02:37.083718+00:00",
+    "python-insider": "2026-12-09T07:02:37.083718+00:00",
+    "quanta-magazine": "2026-12-09T07:02:37.083718+00:00",
+    "rust-blog": "2026-12-09T07:02:37.083718+00:00",
+    "simon-willison": "2026-12-09T07:02:37.083718+00:00",
+    "this-week-in-rust": "2026-12-09T07:02:37.083718+00:00"
   }
 }
