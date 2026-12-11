@@ -3113,18 +3113,54 @@
       "published_at": "2026-12-09T05:00:00Z",
       "fetched_at": "2026-12-10T10:43:33.209869Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election/",
+      "source": "Django weblog",
+      "platform": "website",
+      "author": "Priya Pahwa and the DSF Board",
+      "title": "Voting in the 2027 DSF Board Election",
+      "content": "Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduces a change to the DSF’s Voting Member rules that is being put into practice for the first time in this election. Before casting your ballot, please take some time to read the 2027 DSF Board Candidates post and learn about the candidates. How to vote If you're eligible to vote, we'll send you instructions by email shortly. If you don't see it in your inbox, please check your spam folder. Voting is open until 23:59 on December 20, 2026, Anywhere on Earth (AoE) . Check here for the local timezone. How ranked choice voting works We use RankedVote to conduct our elections, using Ranked Choice Voting . When you open the ballot, the candidates will appear in a random order. You can then move them into your preferred order, placing your most preferred candidate first, followed by your next choice, and so on. You can try out the voting experience with this Family Movie Night demo . Note: One of the five seats is a one-year term. It can go to the fifth-ranked candidate in the vote, subject to confirmation by the Board at its January meeting, with the new Board onboarded and with everyone's consent. What's new: Voting Members and participation This is the first election being conducted under the DSF's updated Voting Member rules. The Board approved the change on October 8, 2026, and it was incorporated into the DSF bylaws through PR #13 , following the community comment period announced in Proposed change to DSF voting membership . Thank you to everyone who read the proposal, joined the discussion, and shared feedback throughout the process. Why we made the change Until now, election quorum was measured against all members on the membership list, including those who no longer participate in elections. As the DSF grows, this can make quorum increasingly difficult to reach and puts the validity of elections at risk. Counting active Voting Members towards quorum is common practice for nonprofits. This change helps ensure that our elections can reach quorum and continue to represent an engaged membership. What the rule says A Member who does not vote in two (2) consecutive annual Board elections for which they were eligible to vote will have their voting status lapse and will no longer be a Voting Member. That Member will remain a Member of the Foundation and retain all other membership rights. In other words, nobody is being removed from the DSF . If you miss two consecutive elections, you remain a DSF member. You can regain Voting Member status by participating in a future election, in accordance with the bylaws. How we're putting it into practice To introduce the new rule gradually and maintain accurate participation records, we'll track voting in the following elections: 2026 DSF Board election (held the previous year): We emailed every member on the membership list and recorded who voted. 2027 DSF Board election (currently ongoing): We will email every member on the membership list and record who votes. 2028 DSF Board election: We will use the voting records from the 2026 and 2027 elections to determine who retains Voting Member status under the two-consecutive-election rule. Members who voted in either the 2026 or 2027 election will have participated in at least one of those two elections and will retain their Voting Member status. Members who did not vote in either election will have their voting status lapsed, but will remain DSF members with all other membership rights. What if we don’t reach the quorum this year? The quorum for this election is a majority of Voting Members. That means everyone on the membership list, since no one’s voting status has lapsed under the new rule yet. If turnout is on track to fall short of quorum, we’ll apply the two-election rule using the voting records we already have from the Board elections held in 2024 and 2025. Members who were eligible to vote in both and didn’t vote in either will be marked as inactive. They won’t count toward quorum for this election. Being marked inactive doesn’t remove anyone from the DSF. You stay a member with all your other membership rights, and you can become an active Voting Member again by letting us know in writing that you intend to vote. If this affects you, we’ll email you with the steps and the deadline. We’ll make this call before voting closes and post an update here if it happens. Questions? If you have any questions, we're happy to help. Please email foundation@djangoproject.com . Thank you for being part of Django and for taking the time to vote!",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election/",
+      "published_at": "2026-12-10T20:05:00Z",
+      "fetched_at": "2026-12-11T04:18:16.606225Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "content": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags: schema-migrations , sqlite , sqlite-utils",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "published_at": "2026-12-10T23:29:13Z",
+      "fetched_at": "2026-12-11T04:18:16.606225Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "sqlite-utils 4.3",
+      "content": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\\n  creatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\n  creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed that file, you can apply those migrations to a database like this: sqlite-utils migrate creatures.db Tags: sqlite-utils , schema-migrations , sqlite",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "published_at": "2026-12-10T23:17:18Z",
+      "fetched_at": "2026-12-11T04:18:16.606225Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-10T10:43:33.209869+00:00",
-    "django-weblog": "2026-12-10T10:43:33.209869+00:00",
+    "baeldung-java": "2026-12-11T04:18:16.606225+00:00",
+    "django-weblog": "2026-12-11T04:18:16.606225+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-10T10:43:33.209869+00:00",
-    "math-with-bad-drawings": "2026-12-10T10:43:33.209869+00:00",
-    "python-insider": "2026-12-10T10:43:33.209869+00:00",
-    "quanta-magazine": "2026-12-10T10:43:33.209869+00:00",
-    "rust-blog": "2026-12-10T10:43:33.209869+00:00",
-    "simon-willison": "2026-12-10T10:43:33.209869+00:00",
-    "this-week-in-rust": "2026-12-10T10:43:33.209869+00:00"
+    "julia-evans": "2026-12-11T04:18:16.606225+00:00",
+    "math-with-bad-drawings": "2026-12-11T04:18:16.606225+00:00",
+    "python-insider": "2026-12-11T04:18:16.606225+00:00",
+    "quanta-magazine": "2026-12-11T04:18:16.606225+00:00",
+    "rust-blog": "2026-12-11T04:18:16.606225+00:00",
+    "simon-willison": "2026-12-11T04:18:16.606225+00:00",
+    "this-week-in-rust": "2026-12-11T04:18:16.606225+00:00"
   }
 }
