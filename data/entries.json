@@ -3149,18 +3149,44 @@
       "published_at": "2026-12-10T23:17:18Z",
       "fetched_at": "2026-12-11T04:18:16.606225Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "content": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "published_at": "2026-12-11T08:30:19Z",
+      "fetched_at": "2026-12-11T21:18:36.240821Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.quantamagazine.org/?p=169930",
+      "source": "Quanta Magazine",
+      "platform": "website",
+      "author": "Konstantin Kakaes",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "content": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "published_at": "2026-12-11T16:15:03Z",
+      "fetched_at": "2026-12-11T21:18:36.240821Z",
+      "media_urls": [
+        "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-11T04:18:16.606225+00:00",
-    "django-weblog": "2026-12-11T04:18:16.606225+00:00",
+    "baeldung-java": "2026-12-11T21:18:36.240821+00:00",
+    "django-weblog": "2026-12-11T21:18:36.240821+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-11T04:18:16.606225+00:00",
-    "math-with-bad-drawings": "2026-12-11T04:18:16.606225+00:00",
-    "python-insider": "2026-12-11T04:18:16.606225+00:00",
-    "quanta-magazine": "2026-12-11T04:18:16.606225+00:00",
-    "rust-blog": "2026-12-11T04:18:16.606225+00:00",
-    "simon-willison": "2026-12-11T04:18:16.606225+00:00",
-    "this-week-in-rust": "2026-12-11T04:18:16.606225+00:00"
+    "julia-evans": "2026-12-11T21:18:36.240821+00:00",
+    "math-with-bad-drawings": "2026-12-11T21:18:36.240821+00:00",
+    "python-insider": "2026-12-11T21:18:36.240821+00:00",
+    "quanta-magazine": "2026-12-11T21:18:36.240821+00:00",
+    "rust-blog": "2026-12-11T21:18:36.240821+00:00",
+    "simon-willison": "2026-12-11T21:18:36.240821+00:00",
+    "this-week-in-rust": "2026-12-11T21:18:36.240821+00:00"
   }
 }
