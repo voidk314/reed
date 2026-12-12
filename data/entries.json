@@ -3175,18 +3175,69 @@
       "media_urls": [
         "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp"
       ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "content": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "published_at": "2026-12-11T23:52:35Z",
+      "fetched_at": "2026-12-12T11:25:53.841836Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "GPT-6.3 Astra",
+      "content": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks. The model is also multi-modal beyond just image inputs. From the new model page : In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls. Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data. That persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion: reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}} I ran some pelicans at low, medium, high, xhigh, and max. Here's xhigh and max: I really like the illustration style here ( previous OpenAI models for comparison ). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort. Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem. Via Hacker News Tags: ai , openai , generative-ai , llms , pelican-riding-a-bicycle , llm-release , gpt",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "published_at": "2026-12-11T22:30:41Z",
+      "fetched_at": "2026-12-12T11:25:53.841836Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+        "https://static.simonwillison.net/static/2026/astra-6.3-max.webp"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette-graphql 3.2a0",
+      "content": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "published_at": "2026-12-11T21:16:05Z",
+      "fetched_at": "2026-12-12T11:25:53.841836Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.baeldung.com/?p=205701",
+      "source": "Baeldung Java",
+      "platform": "website",
+      "author": "baeldung",
+      "title": "Java Weekly, Issue 675",
+      "content": "The Spring team is evolving Spring AI quite quickly. The post Java Weekly, Issue 675 first appeared on Baeldung .",
+      "url": "https://www.baeldung.com/java-weekly-675",
+      "published_at": "2026-12-12T10:14:30Z",
+      "fetched_at": "2026-12-12T11:25:53.841836Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-11T21:18:36.240821+00:00",
-    "django-weblog": "2026-12-11T21:18:36.240821+00:00",
+    "baeldung-java": "2026-12-12T11:25:53.841836+00:00",
+    "django-weblog": "2026-12-12T11:25:53.841836+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-11T21:18:36.240821+00:00",
-    "math-with-bad-drawings": "2026-12-11T21:18:36.240821+00:00",
-    "python-insider": "2026-12-11T21:18:36.240821+00:00",
-    "quanta-magazine": "2026-12-11T21:18:36.240821+00:00",
-    "rust-blog": "2026-12-11T21:18:36.240821+00:00",
-    "simon-willison": "2026-12-11T21:18:36.240821+00:00",
-    "this-week-in-rust": "2026-12-11T21:18:36.240821+00:00"
+    "julia-evans": "2026-12-12T11:25:53.841836+00:00",
+    "math-with-bad-drawings": "2026-12-12T11:25:53.841836+00:00",
+    "python-insider": "2026-12-12T11:25:53.841836+00:00",
+    "quanta-magazine": "2026-12-12T11:25:53.841836+00:00",
+    "rust-blog": "2026-12-12T11:25:53.841836+00:00",
+    "simon-willison": "2026-12-12T11:25:53.841836+00:00",
+    "this-week-in-rust": "2026-12-12T11:25:53.841836+00:00"
   }
 }
