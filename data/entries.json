@@ -3290,18 +3290,80 @@
         "https://static.simonwillison.net/static/2026/astra-3d/genmon-2132089244768464967.jpg",
         "https://static.simonwillison.net/static/2026/astra-3d/gabrielchua-2131479019971555620.jpg"
       ]
+    },
+    {
+      "id": "website:https://blog.python.org/2026/12/abi3t/",
+      "source": "Python Insider",
+      "platform": "website",
+      "author": "Petr Viktorin",
+      "title": "Stable ABI for Free-Threaded Builds",
+      "content": "",
+      "url": "https://blog.python.org/2026/12/abi3t/",
+      "published_at": "2026-12-14T00:00:00Z",
+      "fetched_at": "2026-12-15T05:34:24.722817Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "content": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette , sqlite-utils",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "published_at": "2026-12-14T23:52:55Z",
+      "fetched_at": "2026-12-15T05:34:24.722817Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Quoting Sarah Drasner",
+      "content": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "published_at": "2026-12-14T23:01:10Z",
+      "fetched_at": "2026-12-15T05:34:24.722817Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "sqlite-utils 4.4",
+      "content": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "published_at": "2026-12-14T22:41:58Z",
+      "fetched_at": "2026-12-15T05:34:24.722817Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.quantamagazine.org/?p=169943",
+      "source": "Quanta Magazine",
+      "platform": "website",
+      "author": "Claire L. Evans",
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "content": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "published_at": "2026-12-14T14:50:19Z",
+      "fetched_at": "2026-12-15T05:34:24.722817Z",
+      "media_urls": [
+        "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-14T08:11:36.891592+00:00",
-    "django-weblog": "2026-12-14T08:11:36.891592+00:00",
+    "baeldung-java": "2026-12-15T05:34:24.722817+00:00",
+    "django-weblog": "2026-12-15T05:34:24.722817+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-14T08:11:36.891592+00:00",
-    "math-with-bad-drawings": "2026-12-14T08:11:36.891592+00:00",
-    "python-insider": "2026-12-14T08:11:36.891592+00:00",
-    "quanta-magazine": "2026-12-14T08:11:36.891592+00:00",
-    "rust-blog": "2026-12-14T08:11:36.891592+00:00",
-    "simon-willison": "2026-12-14T08:11:36.891592+00:00",
-    "this-week-in-rust": "2026-12-14T08:11:36.891592+00:00"
+    "julia-evans": "2026-12-15T05:34:24.722817+00:00",
+    "math-with-bad-drawings": "2026-12-15T05:34:24.722817+00:00",
+    "python-insider": "2026-12-15T05:34:24.722817+00:00",
+    "quanta-magazine": "2026-12-15T05:34:24.722817+00:00",
+    "rust-blog": "2026-12-15T05:34:24.722817+00:00",
+    "simon-willison": "2026-12-15T05:34:24.722817+00:00",
+    "this-week-in-rust": "2026-12-15T05:34:24.722817+00:00"
   }
 }
