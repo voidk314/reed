@@ -3529,18 +3529,72 @@
       "published_at": "2026-12-17T00:00:00Z",
       "fetched_at": "2026-12-17T15:43:49.321460Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "UK mountains in the Grand Canyon",
+      "content": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "published_at": "2026-12-17T22:32:19Z",
+      "fetched_at": "2026-12-17T23:47:59.508452Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "content": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: Tags: youtube , markdown , datasette , alex-garcia",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "published_at": "2026-12-17T21:14:21Z",
+      "fetched_at": "2026-12-17T23:47:59.508452Z",
+      "media_urls": [
+        "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "content": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide , datasette , datasette-lite",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "published_at": "2026-12-17T01:02:01Z",
+      "fetched_at": "2026-12-17T23:47:59.508452Z",
+      "media_urls": [
+        "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp"
+      ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "re2-pyodide v1.1.20261208",
+      "content": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one. For the moment though, you can get a package to install my version for Pyodide by adding this to pyproject.toml : dependencies = [\n    \"google-re2; sys_platform != 'emscripten'\",\n    \"re2-pyodide; sys_platform == 'emscripten'\",\n] That syntax is Python packaging environment markers . Tags: regular-expressions , open-source , datasette , webassembly , pyodide , python",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "published_at": "2026-12-17T00:42:42Z",
+      "fetched_at": "2026-12-17T23:47:59.508452Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-17T20:26:39.134760+00:00",
-    "django-weblog": "2026-12-17T20:26:39.134760+00:00",
+    "baeldung-java": "2026-12-17T23:47:59.508452+00:00",
+    "django-weblog": "2026-12-17T23:47:59.508452+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-17T20:26:39.134760+00:00",
-    "math-with-bad-drawings": "2026-12-17T20:26:39.134760+00:00",
-    "python-insider": "2026-12-17T20:26:39.134760+00:00",
-    "quanta-magazine": "2026-12-17T20:26:39.134760+00:00",
-    "rust-blog": "2026-12-17T20:26:39.134760+00:00",
-    "simon-willison": "2026-12-17T20:26:39.134760+00:00",
-    "this-week-in-rust": "2026-12-17T20:26:39.134760+00:00"
+    "julia-evans": "2026-12-17T23:47:59.508452+00:00",
+    "math-with-bad-drawings": "2026-12-17T23:47:59.508452+00:00",
+    "python-insider": "2026-12-17T23:47:59.508452+00:00",
+    "quanta-magazine": "2026-12-17T23:47:59.508452+00:00",
+    "rust-blog": "2026-12-17T23:47:59.508452+00:00",
+    "simon-willison": "2026-12-17T23:47:59.508452+00:00",
+    "this-week-in-rust": "2026-12-17T23:47:59.508452+00:00"
   }
 }
