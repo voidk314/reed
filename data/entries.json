@@ -3517,18 +3517,30 @@
       "published_at": "2026-12-16T05:00:00Z",
       "fetched_at": "2026-12-17T02:10:03.859029Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+      "source": "Rust Blog",
+      "platform": "website",
+      "author": "The Rustup Team",
+      "title": "Announcing rustup 1.29.4",
+      "content": "The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust , a\nprogramming language that empowers everyone to build reliable and efficient\nsoftware. What's new in rustup 1.29.4 This is a small release which brings the following changes: rustls and OpenSSL are updated to make rustup use post-quantum cryptography\nkey exchange algorithms whenever possible. See also Rust, Post-Quantum Cryptography, and You . rustup-init 's auto-installation of MSVC on Windows now defaults to Visual\nStudio 2026 and supports ARM64 hosts. How to update If you have a previous version of rustup installed, getting the new one is as easy as stopping\nany programs which may be using rustup (e.g. closing your IDE) and running: $ rustup self update Rustup will also automatically update itself at the end of a normal toolchain update: $ rustup update For this particular release, if you have encountered any issues during\nself-update, you may try to update rustup manually by following the steps below: Download the corresponding rustup-init binary for\nyour platform. Make double sure that no other rustup processes are running. Replace your existing rustup binary with the downloaded rustup-init renamed to rustup . As a reminder, this binary is often located at $HOME/.cargo/bin/rustup , or $CARGO_HOME/bin/rustup if you have overridden the $CARGO_HOME environment\nvariable. If you don't have it already, you can get rustup from the appropriate page on our website. Rustup's documentation is also available in the rustup book . Caveats Rustup releases can come with problems not caused by rustup itself but just due to having a new release. In particular, anti-malware scanners might block rustup or stop it from creating or copying\nfiles, especially when installing rust-docs which contains many small files. Issues like this should be automatically resolved in a few weeks when the anti-malware scanners are updated\nto be aware of the new rustup release. Thanks Thanks again to all the contributors who made this rustup release possible!",
+      "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+      "published_at": "2026-12-17T00:00:00Z",
+      "fetched_at": "2026-12-17T15:43:49.321460Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-17T08:47:09.140150+00:00",
-    "django-weblog": "2026-12-17T08:47:09.140150+00:00",
+    "baeldung-java": "2026-12-17T15:43:49.321460+00:00",
+    "django-weblog": "2026-12-17T15:43:49.321460+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-17T08:47:09.140150+00:00",
-    "math-with-bad-drawings": "2026-12-17T08:47:09.140150+00:00",
-    "python-insider": "2026-12-17T08:47:09.140150+00:00",
-    "quanta-magazine": "2026-12-17T08:47:09.140150+00:00",
-    "rust-blog": "2026-12-17T08:47:09.140150+00:00",
-    "simon-willison": "2026-12-17T08:47:09.140150+00:00",
-    "this-week-in-rust": "2026-12-17T08:47:09.140150+00:00"
+    "julia-evans": "2026-12-17T15:43:49.321460+00:00",
+    "math-with-bad-drawings": "2026-12-17T15:43:49.321460+00:00",
+    "python-insider": "2026-12-17T15:43:49.321460+00:00",
+    "quanta-magazine": "2026-12-17T15:43:49.321460+00:00",
+    "rust-blog": "2026-12-17T15:43:49.321460+00:00",
+    "simon-willison": "2026-12-17T15:43:49.321460+00:00",
+    "this-week-in-rust": "2026-12-17T15:43:49.321460+00:00"
   }
 }
