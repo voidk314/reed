@@ -3647,18 +3647,78 @@
       "media_urls": [
         "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp"
       ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "content": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "published_at": "2026-12-18T21:31:00Z",
+      "fetched_at": "2026-12-19T00:14:54.845114Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette-import-from-url 0.1a1",
+      "content": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "published_at": "2026-12-18T19:58:31Z",
+      "fetched_at": "2026-12-19T00:14:54.845114Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette-open-data-search 0.1a0",
+      "content": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "published_at": "2026-12-18T19:54:46Z",
+      "fetched_at": "2026-12-19T00:14:54.845114Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "content": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [\n    \"ijson; sys_platform != 'emscripten'\",\n    \"ijson-pyodide; sys_platform == 'emscripten'\",\n] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "published_at": "2026-12-18T17:30:39Z",
+      "fetched_at": "2026-12-19T00:14:54.845114Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "content": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "published_at": "2026-12-18T15:33:37Z",
+      "fetched_at": "2026-12-19T00:14:54.845114Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-18T21:01:50.630462+00:00",
-    "django-weblog": "2026-12-18T21:01:50.630462+00:00",
+    "baeldung-java": "2026-12-19T00:14:54.845114+00:00",
+    "django-weblog": "2026-12-19T00:14:54.845114+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-18T21:01:50.630462+00:00",
-    "math-with-bad-drawings": "2026-12-18T21:01:50.630462+00:00",
-    "python-insider": "2026-12-18T21:01:50.630462+00:00",
-    "quanta-magazine": "2026-12-18T21:01:50.630462+00:00",
-    "rust-blog": "2026-12-18T21:01:50.630462+00:00",
-    "simon-willison": "2026-12-18T21:01:50.630462+00:00",
-    "this-week-in-rust": "2026-12-18T21:01:50.630462+00:00"
+    "julia-evans": "2026-12-19T00:14:54.845114+00:00",
+    "math-with-bad-drawings": "2026-12-19T00:14:54.845114+00:00",
+    "python-insider": "2026-12-19T00:14:54.845114+00:00",
+    "quanta-magazine": "2026-12-19T00:14:54.845114+00:00",
+    "rust-blog": "2026-12-19T00:14:54.845114+00:00",
+    "simon-willison": "2026-12-19T00:14:54.845114+00:00",
+    "this-week-in-rust": "2026-12-19T00:14:54.845114+00:00"
   }
 }
