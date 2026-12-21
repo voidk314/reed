@@ -3771,18 +3771,44 @@
       "published_at": "2026-12-19T23:56:01Z",
       "fetched_at": "2026-12-20T02:14:43.346712Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "content": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "published_at": "2026-12-20T22:50:17Z",
+      "fetched_at": "2026-12-21T01:57:04.123260Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.baeldung.com/?p=205752",
+      "source": "Baeldung Java",
+      "platform": "website",
+      "author": "Sagar Verma",
+      "title": "A Guide to TodoWriteTool in Spring AI",
+      "content": "Learn to implement a TodoWriteTool to let your agent keep track of its tasks. The post A Guide to TodoWriteTool in Spring AI first appeared on Baeldung .",
+      "url": "https://www.baeldung.com/spring-ai-todowritetool",
+      "published_at": "2026-12-21T00:50:47Z",
+      "fetched_at": "2026-12-21T01:57:04.123260Z",
+      "media_urls": [
+        "https://www.baeldung.com/wp-content/uploads/2024/11/Spring-Featured-Image-11-1024x536.jpg"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-20T22:42:48.899044+00:00",
-    "django-weblog": "2026-12-20T22:42:48.899044+00:00",
+    "baeldung-java": "2026-12-21T01:57:04.123260+00:00",
+    "django-weblog": "2026-12-21T01:57:04.123260+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-20T22:42:48.899044+00:00",
-    "math-with-bad-drawings": "2026-12-20T22:42:48.899044+00:00",
-    "python-insider": "2026-12-20T22:42:48.899044+00:00",
-    "quanta-magazine": "2026-12-20T22:42:48.899044+00:00",
-    "rust-blog": "2026-12-20T22:42:48.899044+00:00",
-    "simon-willison": "2026-12-20T22:42:48.899044+00:00",
-    "this-week-in-rust": "2026-12-20T22:42:48.899044+00:00"
+    "julia-evans": "2026-12-21T01:57:04.123260+00:00",
+    "math-with-bad-drawings": "2026-12-21T01:57:04.123260+00:00",
+    "python-insider": "2026-12-21T01:57:04.123260+00:00",
+    "quanta-magazine": "2026-12-21T01:57:04.123260+00:00",
+    "rust-blog": "2026-12-21T01:57:04.123260+00:00",
+    "simon-willison": "2026-12-21T01:57:04.123260+00:00",
+    "this-week-in-rust": "2026-12-21T01:57:04.123260+00:00"
   }
 }
