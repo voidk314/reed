@@ -3940,18 +3940,44 @@
       "published_at": "2026-12-22T23:58:27Z",
       "fetched_at": "2026-12-23T08:37:52.575486Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Quoting Boris Cherny",
+      "content": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "published_at": "2026-12-23T10:29:47Z",
+      "fetched_at": "2026-12-23T16:27:33.080688Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.quantamagazine.org/?p=170255",
+      "source": "Quanta Magazine",
+      "platform": "website",
+      "author": "Emily Buder",
+      "title": "The Year Mathematics Changed Forever",
+      "content": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "published_at": "2026-12-23T15:18:59Z",
+      "fetched_at": "2026-12-23T16:27:33.080688Z",
+      "media_urls": [
+        "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-23T08:37:52.575486+00:00",
-    "django-weblog": "2026-12-23T08:37:52.575486+00:00",
+    "baeldung-java": "2026-12-23T16:27:33.080688+00:00",
+    "django-weblog": "2026-12-23T16:27:33.080688+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-23T08:37:52.575486+00:00",
-    "math-with-bad-drawings": "2026-12-23T08:37:52.575486+00:00",
-    "python-insider": "2026-12-23T08:37:52.575486+00:00",
-    "quanta-magazine": "2026-12-23T08:37:52.575486+00:00",
-    "rust-blog": "2026-12-23T08:37:52.575486+00:00",
-    "simon-willison": "2026-12-23T08:37:52.575486+00:00",
-    "this-week-in-rust": "2026-12-23T08:37:52.575486+00:00"
+    "julia-evans": "2026-12-23T16:27:33.080688+00:00",
+    "math-with-bad-drawings": "2026-12-23T16:27:33.080688+00:00",
+    "python-insider": "2026-12-23T16:27:33.080688+00:00",
+    "quanta-magazine": "2026-12-23T16:27:33.080688+00:00",
+    "rust-blog": "2026-12-23T16:27:33.080688+00:00",
+    "simon-willison": "2026-12-23T16:27:33.080688+00:00",
+    "this-week-in-rust": "2026-12-23T16:27:33.080688+00:00"
   }
 }
