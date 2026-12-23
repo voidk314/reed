@@ -3880,18 +3880,66 @@
       "media_urls": [
         "https://media.djangoproject.com/blog/images/2026/12/2027_DSF_Board_SEgvk4D.png"
       ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "datasette-export-database 0.3a3",
+      "content": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "published_at": "2026-12-22T23:57:20Z",
+      "fetched_at": "2026-12-23T01:39:16.992505Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "llm-anthropic 0.32",
+      "content": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "published_at": "2026-12-22T23:53:09Z",
+      "fetched_at": "2026-12-23T01:39:16.992505Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "asgi-gzip 0.4",
+      "content": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "published_at": "2026-12-22T23:49:26Z",
+      "fetched_at": "2026-12-23T01:39:16.992505Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "content": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. You need protection against maliciously large responses, or tarpit URLs that tie up your client by trickling back content at a deliberately slow speed. You need to watch out for DNS rebinding attacks , where you resolve DNS from an attacker's server which then switches the response to something malicious in between your initial check and your final response. I went looking for a Python library for this and found safehttpx , recently reworked on top of httpx2 by Gradio. Here's a research report where I had Codex + GPT-6.3 Astra evaluate the library for me. Tags: sandboxing , python , httpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "published_at": "2026-12-21T04:55:00Z",
+      "fetched_at": "2026-12-23T01:39:16.992505Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-22T21:21:48.696164+00:00",
-    "django-weblog": "2026-12-22T21:21:48.696164+00:00",
+    "baeldung-java": "2026-12-23T01:39:16.992505+00:00",
+    "django-weblog": "2026-12-23T01:39:16.992505+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-22T21:21:48.696164+00:00",
-    "math-with-bad-drawings": "2026-12-22T21:21:48.696164+00:00",
-    "python-insider": "2026-12-22T21:21:48.696164+00:00",
-    "quanta-magazine": "2026-12-22T21:21:48.696164+00:00",
-    "rust-blog": "2026-12-22T21:21:48.696164+00:00",
-    "simon-willison": "2026-12-22T21:21:48.696164+00:00",
-    "this-week-in-rust": "2026-12-22T21:21:48.696164+00:00"
+    "julia-evans": "2026-12-23T01:39:16.992505+00:00",
+    "math-with-bad-drawings": "2026-12-23T01:39:16.992505+00:00",
+    "python-insider": "2026-12-23T01:39:16.992505+00:00",
+    "quanta-magazine": "2026-12-23T01:39:16.992505+00:00",
+    "rust-blog": "2026-12-23T01:39:16.992505+00:00",
+    "simon-willison": "2026-12-23T01:39:16.992505+00:00",
+    "this-week-in-rust": "2026-12-23T01:39:16.992505+00:00"
   }
 }
