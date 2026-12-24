@@ -3990,18 +3990,44 @@
       "published_at": "2026-12-23T05:00:00Z",
       "fetched_at": "2026-12-24T01:45:40.151169Z",
       "media_urls": []
+    },
+    {
+      "id": "website:https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "source": "Rust Blog",
+      "platform": "website",
+      "author": "The Rust Release Team",
+      "title": "Announcing Rust 1.101.0",
+      "content": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup , you can get 1.101.0 with: $ rustup update stable If you don't have it already, you can get rustup from the appropriate page on our website, and check out the detailed release notes for 1.101.0 . If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel ( rustup default beta ) or the nightly channel ( rustup default nightly ). Please report any bugs you might come across! What's in 1.101.0 stable Configurable default compilation profiles in Cargo Rust 1.101 adds the build.profile setting to choose the default profile for\nmost build commands, and install.profile for cargo install . We are exploring ways to make the dev profile faster\nto build, such as generating less debuginfo by default. If you rely on a\ndebugger, you can set build.profile to \"debug\" in .cargo/config.toml to\nkeep full debugger support as we evolve the dev profile in future releases. Per-function configurable optimizations Rust 1.101.0 stabilizes per-function controls on optimization strategy.\nThis attribute currently comes in three forms: #[optimize(size)] , #[optimize(speed)] and #[optimize(none)] . In their current implementation, these attributes only affect optimized builds, and have no effect\nif optimizations are disabled (i.e. on -C opt-level=0 ). Like most optimization-related attributes and controls, these are hints to the\ncompiler, and any specific results are not guaranteed by the language. For example,\na speed-optimized function may sometimes be smaller than the same function\nmarked for size optimization. # [ optimize ( size ) ] fn make_me_small ( ) { // This function will be optimized to minimize code size, even if the program is optimized for speed. // Useful for rarely called functions in performance-sensitive programs. } # [ optimize ( speed ) ] fn go_fast ( ) { // This function will be optimized to maximize speed, even if the program is optimized for size. // Useful for very frequently called functions in otherwise size-constrained situations. } # [ optimize ( none ) ] fn debug_me ( ) { // This function will avoid most optimizations being applied. // Useful to ease debugging of individual functions without slowing down the rest of the program. } Cargo trim-paths for better privacy and reproducibility Nearly a decade after the first request ,\nCargo can now sanitize absolute paths in your build outputs.\nThese paths may leak details like your username or home directory,\nand get in the way of reproducible builds. Rust 1.101 stabilizes the trim-paths Cargo profile setting from RFC 3127 .\nFor example, to opt in for release builds: [ profile . release ] trim-paths = \" object \" We are considering making \"object\" the default\nfor some built-in profiles in a future release.\nIf a debugger, profiler, crash reporter, or coverage tool\ndoesn't work well with trimmed paths,\nplease report in this issue . See the documentation for other options, debugger support, and platform caveats. Cargo fetches with the git CLI by default When fetching git dependencies, Cargo now uses the git CLI if it is\ninstalled, and falls back to the built-in git support if not. This means\nfetches respect more of your git setup, such as SSH configuration and\nauthentication. Cargo plans to require git for git fetches in a future release. If you run\ninto problems with this new default, you can temporarily switch back via net.git-fetch-with-cli=false , and please report in this issue . SyncView wrapper Rust's borrow checker helps prevent (among other things) data races by requiring references to be\neither unique ( &mut T ) or shared ( &T ). Shared references can be\ncopied any number of times, since the view of the data will always be\nconsistent if it doesn't change. Mutable references, on the other hand, require\nuniqueness to ensure that only one thing can modify the data at a time. However, this becomes a problem with certain types with interior mutability ,\nwhere mutation is allowed regardless of whether references are unique or not. For single threaded code, std::cell provides abstractions for safe interior\nmutability. For multi threaded code, Rust requires that the Sync trait is\nimplemented in order to share a value across threads. This trait is unsafe to\nimplement and requires the type to guarantee it prevents data races when shared\n( &T ) across threads. Normally, sharing interior-mutable values across threads requires atomics or mutexes, but these\nall have a runtime cost, and sometimes, we can genuinely avoid this cost. For\nexample, what if we just \"disabled\" access to the non- Sync fields unless we\nactually had unique access? This is exactly what SyncView does: use std :: sync :: SyncView ; use std :: sync :: mpsc :: { self , Receiver } ; use std :: thread ; struct Inbox { name : & ' static str , receiver : SyncView < Receiver < u32 > > , } impl Inbox { fn name ( & self ) -> & ' static str { self . name } fn recv ( & mut self ) -> u32 { self . receiver . as_mut ( ) . recv ( ) . unwrap ( ) } } Here, we have an Inbox whose name can be shared ( &Inbox ) across threads,\nbut whose actual messages cannot be read without a compile-time guarantee that\nonly one thread is accessing the Inbox . For example, with thread::scope we can guarantee all the threads which had a reference to the inbox joined\nbefore a new thread can actually read the messages: let ( sender , receiver ) = mpsc :: channel ( ) ; let mut inbox = Inbox { name : \" jobs \" , receiver : SyncView :: new ( receiver ) } ; sender . send ( 42 ) . unwrap ( ) ; drop ( sender ) ; thread :: scope ( | scope | { let reader = scope . spawn ( | | inbox . name ( ) ) ; assert_eq! ( inbox . name ( ) , \" jobs \" ) ; assert_eq! ( reader . join ( ) . unwrap ( ) , \" jobs \" ) ; } ) ; let message = thread :: spawn ( move | | inbox . recv ( ) ) . join ( ) . unwrap ( ) ; assert_eq! ( message , 42 ) ; println! ( \" Shared Inbox across threads, then moved it to a worker and received 42 \" ) ; Here, no runtime cost is required to ensure that the messages are received from\nonly one thread, because the compiler proves this at compile time. Stabilized APIs String::into_chars string::IntoChars Vec::try_remove vec::IntoIter is now explicitly nameable as a type with custom allocators vec::IntoIter::allocator <[T]>::split_once <[T]>::rsplit_once <*const T>::try_cast_aligned <*mut T>::try_cast_aligned NonNull::try_cast_aligned <*const T>::cast_slice <*mut T>::cast_slice NonNull::cast_slice <uN>::funnel_shl <uN>::funnel_shr <uN>::unchecked_funnel_shl <uN>::unchecked_funnel_shr From<&NonZero<T>> for &T From<[NonZero<T>; N]> for [T; N] TryFrom<&T> for &NonZero<T> TryFrom<&[T]> for &[NonZero<T>] TryFrom<[T; N]> for [NonZero<T>; N] impl Default for NumBuffer ffi::c_str::Display ffi::CStr::display fmt::DebugList::entry_with fmt::DebugMap::key_with fmt::DebugMap::value_with fmt::DebugSet::entry_with fmt::DebugStruct::field_with fmt::DebugTuple::field_with sync::SyncView os::windows::process::CommandExt::inherit_handles os::windows::process::ExitCodeExt arch::loongarch64::lsx_* arch::loongarch64::lasx_* These previously stable APIs are now stable in const contexts: BinaryHeap::len BinaryHeap::is_empty BTreeMap::len BTreeMap::is_empty BTreeSet::len BTreeSet::is_empty LinkedList::len LinkedList::is_empty VecDeque::len VecDeque::is_empty Other changes Check out everything that changed in Rust , Cargo , and Clippy . Contributors to 1.101.0 Many people came together to create Rust 1.101.0. We couldn't have done it without all of you. Thanks!",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "published_at": "2026-12-24T00:00:00Z",
+      "fetched_at": "2026-12-24T16:18:48.715549Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://www.baeldung.com/?p=205790",
+      "source": "Baeldung Java",
+      "platform": "website",
+      "author": "Ralf Ueberfuhr",
+      "title": "What’s New in Quarkus 4",
+      "content": "Learn about Quarkus 4 and the changes it introduces. The post What’s New in Quarkus 4 first appeared on Baeldung .",
+      "url": "https://www.baeldung.com/quarkus-4-news",
+      "published_at": "2026-12-24T14:42:50Z",
+      "fetched_at": "2026-12-24T16:18:48.715549Z",
+      "media_urls": [
+        "https://www.baeldung.com/wp-content/uploads/2018/10/Social-Programming-4-k-featured-1024x536.jpg"
+      ]
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-24T08:38:42.943658+00:00",
-    "django-weblog": "2026-12-24T08:38:42.943658+00:00",
+    "baeldung-java": "2026-12-24T16:18:48.715549+00:00",
+    "django-weblog": "2026-12-24T16:18:48.715549+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-24T08:38:42.943658+00:00",
-    "math-with-bad-drawings": "2026-12-24T08:38:42.943658+00:00",
-    "python-insider": "2026-12-24T08:38:42.943658+00:00",
-    "quanta-magazine": "2026-12-24T08:38:42.943658+00:00",
-    "rust-blog": "2026-12-24T08:38:42.943658+00:00",
-    "simon-willison": "2026-12-24T08:38:42.943658+00:00",
-    "this-week-in-rust": "2026-12-24T08:38:42.943658+00:00"
+    "julia-evans": "2026-12-24T16:18:48.715549+00:00",
+    "math-with-bad-drawings": "2026-12-24T16:18:48.715549+00:00",
+    "python-insider": "2026-12-24T16:18:48.715549+00:00",
+    "quanta-magazine": "2026-12-24T16:18:48.715549+00:00",
+    "rust-blog": "2026-12-24T16:18:48.715549+00:00",
+    "simon-willison": "2026-12-24T16:18:48.715549+00:00",
+    "this-week-in-rust": "2026-12-24T16:18:48.715549+00:00"
   }
 }
