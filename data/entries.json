@@ -4155,18 +4155,42 @@
         "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
         "https://static.simonwillison.net/static/2026/descript-broke.webp"
       ]
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Jarvis",
+      "content": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "published_at": "2026-12-30T01:28:11Z",
+      "fetched_at": "2026-12-30T03:41:04.564868Z",
+      "media_urls": []
+    },
+    {
+      "id": "website:https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison",
+      "platform": "website",
+      "author": "",
+      "title": "Quoting Amos Wenger",
+      "content": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "published_at": "2026-12-30T01:19:23Z",
+      "fetched_at": "2026-12-30T03:41:04.564868Z",
+      "media_urls": []
     }
   ],
   "last_fetched": {
-    "baeldung-java": "2026-12-29T23:23:09.024390+00:00",
-    "django-weblog": "2026-12-29T23:23:09.024390+00:00",
+    "baeldung-java": "2026-12-30T03:41:04.564868+00:00",
+    "django-weblog": "2026-12-30T03:41:04.564868+00:00",
     "hacker-news": "2026-11-29T16:51:50.896471+00:00",
-    "julia-evans": "2026-12-29T23:23:09.024390+00:00",
-    "math-with-bad-drawings": "2026-12-29T23:23:09.024390+00:00",
-    "python-insider": "2026-12-29T23:23:09.024390+00:00",
-    "quanta-magazine": "2026-12-29T23:23:09.024390+00:00",
-    "rust-blog": "2026-12-29T23:23:09.024390+00:00",
-    "simon-willison": "2026-12-29T23:23:09.024390+00:00",
-    "this-week-in-rust": "2026-12-29T23:23:09.024390+00:00"
+    "julia-evans": "2026-12-30T03:41:04.564868+00:00",
+    "math-with-bad-drawings": "2026-12-30T03:41:04.564868+00:00",
+    "python-insider": "2026-12-30T03:41:04.564868+00:00",
+    "quanta-magazine": "2026-12-30T03:41:04.564868+00:00",
+    "rust-blog": "2026-12-30T03:41:04.564868+00:00",
+    "simon-willison": "2026-12-30T03:41:04.564868+00:00",
+    "this-week-in-rust": "2026-12-30T03:41:04.564868+00:00"
   }
 }
